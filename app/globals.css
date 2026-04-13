@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-cormorant: var(--font-cormorant);
+  --font-merriweather: var(--font-merriweather);
+
+  --color-gold: #8b6914;
+  --color-gold-light: #d4a843;
+  --color-gold-pale: #d4b870;
+  --color-green: #5a3a2a;
+  --color-green-light: #a08070;
+  --color-cream: #faf8f4;
+  --color-text: #2c2620;
+  --color-text-muted: #5a4a3a;
+  --color-text-light: #6a5a4a;
+  --color-border: #e8e0d0;
+  --color-border-light: #ede5d8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-merriweather), Georgia, serif;
+  background: linear-gradient(135deg, #faf8f4 0%, #f5efe6 50%, #f0e8d8 100%);
+}
